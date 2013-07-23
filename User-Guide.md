@@ -10,7 +10,7 @@ The Rally REST API for .NET provides an intuitive interface to your Rally Data. 
 
 ## Usage
 
-Create a new project in Visual Studio and add a reference to the [Rally.RestApi.dll](https://people.rallydev.com/connector/RallyRestApi/Rally.RestApi-1.0.15.zip) library:
+Create a new project in Visual Studio and add a reference to the Rally.RestApi.dll library downloaded above:
 
 ![alt text](https://developer.help.rallydev.com/sites/default/files/multimedia/reference.PNG "Reference")
 
