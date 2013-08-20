@@ -72,7 +72,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Search Rally for items matching the specified query. Returns a <code>[QueryResult](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_Response_QueryResult.htm)</code>object containing the results of the request.
 - Example:
-
 <code>
 
 	// Build request
@@ -91,7 +90,6 @@ Default is 1.24.</td>
 </code>
 
 - Example Request for Portfolio Items:
-
 <code>
 
 	// Build Portfolio Item Request
@@ -106,7 +104,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Retrieve the Rally object represented by the specified ref. If fetchFields is specified those fields will be included in the returned object. Returns the resulting <code>[DynamicJsonObject](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_DynamicJsonObject.htm)</code>.
 - Example:
-
 <code>
 
 	DynamicJsonObject item = restApi.GetByReference("https://preview.rallydev.com/slm/webservice/1.40/defect/12345.js", "Name", "FormattedID");
@@ -119,7 +116,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Overload of GetByReference using type and object id instead of a reference. If fetchFields is specified those fields will be included in the returned object. Returns the resulting <code>[DynamicJsonObject](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_DynamicJsonObject.htm)</code>.
 - Example:
-
 <code>
 
 	DynamicJsonObject item = restApi.GetByReference("defect", 12345, "Name", "FormattedID");
@@ -133,7 +129,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Create an object of the specified type with the specified data in Rally. Returns a <code>[CreateResult](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_Response_CreateResult.htm)</code> object with the results of the request.
 - Example:
-
 <code>
 
 	String workspaceRef = "/workspace/12345678910"; DynamicJsonObject toCreate = new DynamicJsonObject();
@@ -147,7 +142,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Update the specified item in Rally. Returns an <code>[OperationResult](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_Response_OperationResult.htm)</code> object with the results of the request.
 - Example:
-
 <code>
 
 	DynamicJsonObject toUpdate = new DynamicJsonObject(); 
@@ -162,7 +156,6 @@ Default is 1.24.</td>
 - Description: Overload of Update using type and object id instead of a reference. Update the specified item in Rally. Returns an <code>[OperationResult](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_Response_OperationResult.htm)</code> object with the results of the request.</td>
 
 - Example:
-
 <code>
 
 	DynamicJsonObject toUpdate = new DynamicJsonObject();
@@ -178,7 +171,6 @@ Default is 1.24.</td>
 </code> object with the results of the request.</td>
 
 - Example:
-
 <code>
 
 	String workspaceRef="/workspace/12345678910";
@@ -194,7 +186,6 @@ Default is 1.24.</td>
 </td>
 
 - Example:
-
 <code>
 
 	String workspaceRef="/workspace/12345678910";
@@ -209,7 +200,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Returns a <code>[DynamicJsonObject](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_DynamicJsonObject.htm)</code> containing the allowed values for the specified type and attribute.
 - Example:
-
 <code>
 
 	DynamicJsonObject allowedValues = restApi.GetAllowedAttributeValues("defect", "severity");
@@ -221,7 +211,6 @@ Default is 1.24.</td>
 - <div>&nbsp; * = required parameter</div>
 - Description: Returns a <code>[QueryResult](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_Response_QueryResult.htm)</code> object containing the attribute definitions for the specified type.
 - Example:
-
 <code>
 
 	DynamicJsonObject allowedValues = restApi.GetAllowedAttributeValues("defect", "severity");
@@ -235,9 +224,8 @@ The Rally REST API for .NET provides the ability to log all requests and respons
 To enable this behavior simply configure one or more trace listeners at the Information level.
 
 Below is an example App.config which will enable this:
-
 <code>
->
+
 	   {
 		configuration:{
 	        system:{
@@ -271,7 +259,6 @@ Below is an example App.config which will enable this:
 ### <a name=".NET-Example"></a>Example
 
 The following code illustrates how to create, update, read, query and delete using the [RallyRestApi](https://docs.rallydev.com/restapinet/html/T_Rally_RestApi_RallyRestApi.htm) object.
-
 <code>
 
 	//Initialize the REST API
