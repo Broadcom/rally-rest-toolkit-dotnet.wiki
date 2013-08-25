@@ -58,7 +58,7 @@ Default is
 <td>The Web Services API version to use.
 
 Default is v2.0</td>
-<td><font face= Courier, Courier New, monospace><font color ="#0000FF">"1.40"</font></font></td>
+<td><font face= Courier, Courier New, monospace><font color ="#0000FF">"v2.0"</font></font></td>
 </tr>
 </tbody></table>
  &nbsp; * = required parameter
