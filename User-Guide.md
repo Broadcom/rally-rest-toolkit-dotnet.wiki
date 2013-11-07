@@ -2,7 +2,7 @@
 
 The Rally REST API for .NET provides an intuitive interface to your Rally Data.  It supports querying items in addition to individual item creates, reads, updates and deletes.  It is compatible with any .NET 4.0 language (C#, VB.NET, F#, etc.)
 
-[Download](https://github.com/RallyTools/RallyRestToolkitFor.NET/releases/download/v2.0/rally-rest-api.net-2.0.zip)
+[Download](https://github.com/RallyTools/RallyRestToolkitFor.NET/releases/download/v2.0.1/rally-rest-api.net-2.0.1.zip)
 
 [Full API documentation](http://rallytools.github.io/RallyRestToolkitFor.NET/Index.html)
 
